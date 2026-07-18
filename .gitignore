@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.env
+_env
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Project runtime data
+db/
+uploads/
+
+# OS/editor junk
+.DS_Store
+.vscode/

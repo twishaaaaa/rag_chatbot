@@ -23,8 +23,9 @@ Context:
 Question:
 {question}
 
-Answer only using
-the provided context.
+Answer the question using only the information in the context above.
+If the context does not contain enough information to answer, respond exactly with:
+"I don't have enough information in the document to answer that."
 """
 
     response = (

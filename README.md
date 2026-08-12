@@ -9,6 +9,21 @@ Upload a PDF and ask questions about it. The app extracts text from the PDF, sto
 - **Embeddings:** Sentence Transformers (`all-MiniLM-L6-v2`)
 - **LLM:** Groq (`llama-3.3-70b-versatile`)
 
+
+## 📷 Screenshots
+
+### uploading 
+
+![uploading](assets/uploading.png)
+
+### uploading 
+
+![uploaded](assets/uploaded.png)
+
+### ask 
+
+![ask](assets/ask.png)
+---
 ## Setup
 
 1. Install dependencies:

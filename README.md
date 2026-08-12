@@ -14,7 +14,7 @@ Upload a PDF and ask questions about it. The app extracts text from the PDF, sto
 
 ### uploading 
 
-![uploading](assets/uploading.png)
+![uploading](assets/uploding.png)
 
 ### uploading 
 
